@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Yao DU (杜尧) — Multimodal AI &amp; MLLM Researcher</title>
+  <meta name="author" content="Yao DU">
+  <meta name="description" content="Yao Du, Ph.D. candidate at HKUST working on Multimodal LLMs, RL Post-training (GRPO), Computer Vision, and Medical AI.">
+  <meta name="keywords" content="Yao Du, 杜尧, HKUST, MLLM, Reinforcement Learning, GRPO, Computer Vision, Medical AI">
+  <link rel="icon" type="image/png" href="images/site-logo.png">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPD2Y5FXB5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YPD2Y5FXB5');
+  </script>
+
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-soft: #eef2ff;
+      --accent: #0ea5e9;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+      --card-bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      font-size: 15.5px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 22px 60px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 16px;
+    }
+    #lang-btn {
+      cursor: pointer;
+      background: var(--bg);
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      border-radius: 6px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    #lang-btn:hover { background: var(--primary); color: #fff; }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-text { flex: 1; }
+    .hero-text h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .status-pill {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .hero-links a {
+      display: inline-block;
+      padding: 5px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--card-bg);
+    }
+    .hero-links a:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .hero-links a.btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .hero-links a.btn-primary:hover { opacity: 0.92; color: #fff; }
+    .avatar {
+      width: 175px;
+      height: 175px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    /* Section headings */
+    h2 {
+      margin: 34px 0 14px;
+      font-size: 1.32rem;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--primary-soft);
+      color: #0f172a;
+    }
+    h3.group-title {
+      margin: 22px 0 10px;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    /* Competencies grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px 16px;
+    }
+    .card h4 { margin: 0 0 6px; font-size: 15px; color: #0f172a; }
+    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+    .skills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .skill-tag {
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* News */
+    .news-list { list-style: none; padding: 0; margin: 0; }
+    .news-list li {
+      display: flex;
+      gap: 12px;
+      padding: 5px 0;
+      font-size: 14.5px;
+    }
+    .news-date {
+      color: var(--primary);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    /* Papers */
+    .paper-item {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+    .paper-title { font-weight: 700; color: #0f172a; font-size: 15.5px; }
+    .paper-authors { font-size: 14px; color: var(--muted); margin: 3px 0; }
+    .paper-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      margin-top: 4px;
+    }
+    .venue-badge {
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .venue-badge.highlight { background: #fef3c7; color: #92400e; }
+    .link-pill {
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      padding: 1px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .link-pill:hover { background: var(--primary); color: #fff; text-decoration: none; }
+    .paper-impact {
+      margin: 6px 0 0;
+      font-size: 13.5px;
+      color: #334155;
+    }
+
+    .lang-zh { display: none; }
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 760px) {
+      .hero { flex-direction: column-reverse; text-align: center; }
+      .hero-links { justify-content: center; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .avatar { width: 140px; height: 140px; }
+    }
+  </style>
+</head>
+
+<body>
+<div class="container">
+  <div class="topbar">
+    <button id="lang-btn" onclick="toggleLang()">中文</button>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Yao DU &nbsp;·&nbsp; 杜尧</h1>
+      <div class="status-pill">
+        <span class="lang-en">Ph.D. Candidate @ HKUST (Expected Dec 2026) · Seeking Full-Time Industry Roles</span>
+        <span class="lang-zh">香港科技大学 ECE 博士生（预计 2026.12 毕业）· 求职意向：大模型/多模态算法工程师 &amp; Research Scientist</span>
+      </div>
+
+      <p class="lang-en">
+        I am a final-year Ph.D. candidate in Electronic and Computer Engineering at
+        <a href="https://hkust.edu.hk/">HKUST</a>, advised by <a href="https://xmengli.github.io/">Prof. Xiaomeng Li</a>.
+        My work bridges <strong>MLLM Post-Training (RL / GRPO)</strong>, <strong>Vision-Language &amp; Video Adaptation</strong>,
+        and <strong>AI for Healthcare &amp; Physical Systems</strong>. Previously, I received my M.Phil. from
+        <a href="https://www.polyu.edu.hk/">PolyU</a> (advised by <a href="https://www.polyu.edu.hk/cee/~ceyxia/">Prof. Yong Xia</a>)
+        and B.Eng. (Rank 1/53) from <a href="https://en.nwpu.edu.cn/">Northwestern Polytechnical University</a>.
+      </p>
+      <p class="lang-zh">
+        我是<a href="https://hkust.edu.hk/">香港科技大学</a>电子与计算机工程系博士研究生，导师为<a href="https://xmengli.github.io/">李小萌教授</a>。
+        研究与工程聚焦于 <strong>多模态大模型后训练（RL / GRPO）</strong>、<strong>视觉-语言与视频高效适配</strong>，以及 <strong>医疗影像与智能物联网系统</strong>。
+        此前本科以专业第一（Rank 1/53）毕业于<a href="https://www.nwpu.edu.cn/">西北工业大学</a>，硕士毕业于<a href="https://www.polyu.edu.hk/">香港理工大学</a>（导师为夏勇讲座教授）。
+      </p>
+
+      <div class="hero-links">
+        <a class="btn-primary" href="files/CV_DUYao_PhD_Update.pdf">Resume / CV (PDF)</a>
+        <a href="mailto:ydubf@connect.ust.hk">Email</a>
+        <a href="https://scholar.google.com/citations?user=8krbrWsAAAAJ">Google Scholar</a>
+        <a href="https://github.com/duyao-art">GitHub</a>
+        <a href="https://www.linkedin.com/in/yao-du-824870206">LinkedIn</a>
+        <a href="https://twitter.com/yao53513502">X / Twitter</a>
+      </div>
+    </div>
+    <img class="avatar" src="images/duyao.jpg" alt="Yao DU">
+  </section>
+
+  <!-- Core Competencies -->
+  <section>
+    <h2>
+      <span class="lang-en">Core Competencies &amp; Engineering Stack</span>
+      <span class="lang-zh">核心技术能力与工程栈</span>
+    </h2>
+    <div class="grid-3">
+      <div class="card">
+        <h4>
+          <span class="lang-en">MLLM Post-Training &amp; RL</span>
+          <span class="lang-zh">大模型后训练与强化微调</span>
+        </h4>
+        <p class="lang-en">SFT &amp; GRPO reinforcement learning on Qwen2.5-VL (3B/7B); reward engineering for long-tailed &amp; quantitative reasoning without inference overhead.</p>
+        <p class="lang-zh">基于 Qwen2.5-VL (3B/7B) 的 SFT 与 GRPO 强化学习；面向长尾分布与数值推理的奖励函数设计，零推理额外开销。</p>
+      </div>
+      <div class="card">
+        <h4>
+          <span class="lang-en">Multimodal &amp; Video Adaptation</span>
+          <span class="lang-zh">多模态与视频高效适配</span>
+        </h4>
+        <p class="lang-en">CLIP/VLM adaptation, PEFT (CoOp/LoRA), attention-based temporal fusion, and latent diffusion cross-modal generation under few-shot / incomplete pairs.</p>
+        <p class="lang-zh">CLIP/VLM 跨模态对齐、参数高效微调（CoOp/LoRA）、视频时序注意力聚合及不完整配对下的扩散模型生成。</p>
+      </div>
+      <div class="card">
+        <h4>
+          <span class="lang-en">Data Pipelines &amp; Edge Deployment</span>
+          <span class="lang-zh">大规模数据管线与边缘部署</span>
+        </h4>
+        <p class="lang-en">Built 13K–129K multimodal training/evaluation pipelines; deployed 5G IoT anomaly detection with source-free domain adaptation on NVIDIA Xavier NX.</p>
+        <p class="lang-zh">主导构建 13K–129K 规模多模态数据与评测基准；完成港珠澳大桥 5G 边缘端（NVIDIA Xavier NX）实机部署。</p>
+      </div>
+    </div>
+
+    <div class="skills-row">
+      <span class="skill-tag">Python / PyTorch</span>
+      <span class="skill-tag">MLLM Post-Training (GRPO / SFT)</span>
+      <span class="skill-tag">Qwen2.5-VL / CLIP / Diffusion</span>
+      <span class="skill-tag">HuggingFace / PEFT</span>
+      <span class="skill-tag">Video Understanding</span>
+      <span class="skill-tag">Domain Adaptation</span>
+      <span class="skill-tag">NVIDIA Xavier NX / Edge AI</span>
+      <span class="skill-tag">Linux / Git / WandB</span>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section>
+    <h2>
+      <span class="lang-en">Recent Highlights</span>
+      <span class="lang-zh">近期动态</span>
+    </h2>
+    <ul class="news-list">
+      <li><span class="news-date">[2026-07]</span><span><span class="lang-en"><em>MUST</em> (Multi-Style Virtual Staining) accepted to <strong>IEEE TMI 2026</strong>.</span><span class="lang-zh">合作论文 <em>MUST</em> 被 <strong>IEEE TMI 2026</strong> 录用。</span></span></li>
+      <li><span class="news-date">[2026-06]</span><span><span class="lang-en"><em>CardiacPULSE</em> accepted to <strong>MICCAI 2026</strong>.</span><span class="lang-zh">合作论文 <em>CardiacPULSE</em> 被 <strong>MICCAI 2026</strong> 录用。</span></span></li>
+      <li><span class="news-date">[2026-05]</span><span><span class="lang-en">First-author paper <em>CCC-GRPO</em> accepted to <strong>ICML 2026</strong>; recognized as <strong>ICML 2026 Gold Reviewer</strong>.</span><span class="lang-zh">一作论文 <em>CCC-GRPO</em> 被 <strong>ICML 2026</strong> 录用，并获评 <strong>ICML 2026 金牌审稿人</strong>。</span></span></li>
+      <li><span class="news-date">[2025-10]</span><span><span class="lang-en">First-author paper <em>PolarHE</em> accepted to <strong>IEEE BIBM 2025</strong>.</span><span class="lang-zh">一作论文 <em>PolarHE</em> 被 <strong>IEEE BIBM 2025</strong> 录用。</span></span></li>
+      <li><span class="news-date">[2025-06]</span><span><span class="lang-en">Two papers accepted to <strong>MICCAI 2025</strong> (<em>CardiacCLIP</em> as <strong>Early Accept</strong>).</span><span class="lang-zh">两篇论文被 <strong>MICCAI 2025</strong> 录用（一作 <em>CardiacCLIP</em> 获 <strong>Early Accept</strong>）。</span></span></li>
+      <li><span class="news-date">[2025-03]</span><span><span class="lang-en">Recognized as <strong>CVPR 2025 Outstanding Reviewer</strong>.</span><span class="lang-zh">获评 <strong>CVPR 2025 优秀审稿人</strong>。</span></span></li>
+    </ul>
+  </section>
+
+  <!-- Publications -->
+  <section>
+    <h2>
+      <span class="lang-en">Selected Publications &amp; Open-Source Work</span>
+      <span class="lang-zh">代表性论文与开源项目</span>
+    </h2>
+
+    <h3 class="group-title">
+      <span class="lang-en">1. MLLM Post-Training, RL &amp; Quantitative Visual Perception</span>
+      <span class="lang-zh">1. 多模态大模型后训练、强化学习与数值感知</span>
+    </h3>
+
+    <div class="paper-item">
+      <div class="paper-title">Injecting Distributional Awareness into MLLMs via Reinforcement Learning for Deep Imbalanced Regression</div>
+      <div class="paper-authors"><strong>Yao Du</strong>, Shanshan Song, Xiaomeng Li&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge highlight">ICML 2026 (First Author)</span>
+        <a class="link-pill" href="https://arxiv.org/abs/2605.01402">arXiv</a>
+        <a class="link-pill" href="https://github.com/xmed-lab/CCC-GRPO">Code</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Proposed plug-and-play batch-level CCC reward for GRPO on Qwen2.5-VL-3B/7B + curated a 129K multimodal DIR benchmark; reduced BoneAge-DIR MAE by <strong>+23.55%</strong> over SFT with zero architectural changes.</span>
+        <span class="lang-zh">基于 Qwen2.5-VL-3B/7B 提出即插即用的 batch 级 CCC 分布感知奖励（GRPO）并构建 129K 多模态长尾基准；不改动模型结构，在 BoneAge-DIR 上相对 SFT 降低 MAE <strong>23.55%</strong>。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">Teach CLIP to Develop a Number Sense for Ordinal Regression</div>
+      <div class="paper-authors"><strong>Yao Du</strong>, Qiang Zhai, Weihang Dai, Xiaomeng Li&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge highlight">ECCV 2024 (First Author)</span>
+        <a class="link-pill" href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/11339.pdf">Paper</a>
+        <a class="link-pill" href="https://github.com/xmed-lab/NumCLIP">Code</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Coarse-to-fine linguistic concept mapping + cross-modal ranking contrastive regularization on CLIP ViT-B/16; boosted historical dating accuracy by <strong>+10.0%</strong> and aesthetics accuracy by <strong>+3.83%</strong>.</span>
+        <span class="lang-zh">在 CLIP ViT-B/16 上提出粗到细语言概念映射与跨模态排序对比正则化；在历史图像断代与美学评分任务上分别提升准确率 <strong>+10.0%</strong> 与 <strong>+3.83%</strong>。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">Semi-Supervised Contrastive Learning for Deep Regression with Ordinal Rankings from Spectral Seriation</div>
+      <div class="paper-authors">Weihang Dai, <strong>Yao Du</strong>, Hanru Bai, Kwang-Ting Cheng, Xiaomeng Li&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">NeurIPS 2023 (Second Author)</span>
+        <a class="link-pill" href="https://openreview.net/pdf?id=ij3svnPLzG">Paper</a>
+        <a class="link-pill" href="https://github.com/xmed-lab/CLSS">Code</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">First framework to recover ordinal supervision from unlabeled feature similarity via spectral seriation for semi-supervised contrastive regression.</span>
+        <span class="lang-zh">首个通过谱排序从无标注特征相似度中恢复序数监督信号的半监督对比回归框架，并附理论收敛保证。</span>
+      </p>
+    </div>
+
+    <h3 class="group-title">
+      <span class="lang-en">2. Video Foundation Model Adaptation &amp; Computational Pathology</span>
+      <span class="lang-zh">2. 视频基础模型适配与多模态医学影像</span>
+    </h3>
+
+    <div class="paper-item">
+      <div class="paper-title">CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner</div>
+      <div class="paper-authors"><strong>Yao Du</strong>, Jiarong Guo, Xiaomeng Li&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge highlight">MICCAI 2025 · Early Accept (First Author)</span>
+        <a class="link-pill" href="https://papers.miccai.org/miccai-2025/paper/0034_paper.pdf">Paper</a>
+        <a class="link-pill" href="https://github.com/xmed-lab/CardiacCLIP">Code</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Built a unified fine-tuning codebase for echocardiogram foundation models (EchoCLIP, EchoPrime, PanEcho); reduced 1-shot LVEF MAE by <strong>2.07</strong> on EchoNet-Dynamic (10K+ videos).</span>
+        <span class="lang-zh">搭建兼容 EchoCLIP/EchoPrime/PanEcho 的统一视频微调代码库，结合时序注意力聚合与多尺度缩放，在 EchoNet-Dynamic 1-shot 设置下 MAE 降低 <strong>2.07</strong>。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">Beyond H&amp;E: Unlocking Pathological Insights with Polarization Imaging</div>
+      <div class="paper-authors"><strong>Yao Du</strong>, Jiaxin Zhuang, Xiaoyu Zheng, Jing Cong, Limei Guo, Chao He, Lin Luo, Xiaomeng Li&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">IEEE BIBM 2025 (First Author)</span>
+        <a class="link-pill" href="https://ieeexplore.ieee.org/document/11356760">Paper</a>
+        <a class="link-pill" href="https://arxiv.org/abs/2503.05933">arXiv</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Curated a <strong>13,000+ paired Polar-H&amp;E</strong> dataset with custom optical acquisition pipeline; feature disentanglement improves H&amp;E-only test-time classification (86.70% Chaoyang / 89.06% MHIST).</span>
+        <span class="lang-zh">协同搭建偏振成像采集管线并构建 <strong>13,000+</strong> 配对 Polar-H&amp;E 数据集，通过特征解耦实现训练期跨模态增强、推理期仅需常规 H&amp;E。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">MUST: Multi-Style Virtual Staining with Incomplete Pairs</div>
+      <div class="paper-authors">Jiaxin Zhuang, <strong>Yao Du</strong>, Xiaoyu Zheng, Linshan Wu, Chao He, Lin Luo, Hao Chen&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">IEEE TMI 2026 (Second Author)</span>
+        <a class="link-pill" href="https://doi.org/10.1109/TMI.2026.3709810">DOI</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Latent diffusion with cross-modality cross-attention and contrastive semantic preservation for multi-style histology virtual staining under incomplete pairing.</span>
+        <span class="lang-zh">基于隐空间扩散与跨模态交叉注意力，解决不完全配对条件下多染色模态虚拟生成问题。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">CardiacPULSE: Frequency-Aware Self-Supervised Cardiac Phase Detection in Echocardiography</div>
+      <div class="paper-authors">Jiarong Guo, Jiewen Yang, <strong>Yao Du</strong>, Yi Qin, Xiaomeng Li&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">MICCAI 2026</span>
+        <a class="link-pill" href="https://papers.miccai.org/miccai-2026/paper/1789_paper.pdf">Paper</a>
+        <a class="link-pill" href="https://github.com/xmed-lab/CardiacPulse">Code</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Ultralight <strong>103K-parameter</strong> edge-friendly network using Fourier temporal priors; achieves 34.0 ms MAE (-31%) without ECG or phase labels.</span>
+        <span class="lang-zh">仅 <strong>103K 参数</strong>的轻量频域自监督网络，无需 ECG 或标注即可定位超声关键帧，误差降低 31%。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">Diffusion-based Virtual Staining from Polarimetric Mueller Matrix Imaging</div>
+      <div class="paper-authors">Xiaoyu Zheng, Jing Wen, Jiaxin Zhuang, <strong>Yao Du</strong>, Jing Cong, Limei Guo, Chao He, Lin Luo, Hao Chen</div>
+      <div class="paper-meta">
+        <span class="venue-badge">MICCAI 2025</span>
+        <a class="link-pill" href="https://papers.miccai.org/miccai-2025/paper/3549_paper.pdf">Paper</a>
+      </div>
+    </div>
+
+    <h3 class="group-title">
+      <span class="lang-en">3. Edge AIoT &amp; Industrial Infrastructure Systems</span>
+      <span class="lang-zh">3. 边缘智能物联网与工程系统落地</span>
+    </h3>
+
+    <div class="paper-item">
+      <div class="paper-title">Wireless IoT Monitoring System in Hong Kong–Zhuhai–Macao Bridge and Edge Computing for Anomaly Detection</div>
+      <div class="paper-authors">Xiaoyou Wang, Wanglin Wu, <strong>Yao Du</strong>, Jiannong Cao, Qianyi Chen, Yong Xia&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">IEEE IoT Journal 2023 (66 Citations)</span>
+        <a class="link-pill" href="https://ieeexplore.ieee.org/document/10197602">Paper</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Deployed AI anomaly detection on <strong>NVIDIA Xavier NX</strong> over 5G for the Hong Kong–Zhuhai–Macao Bridge using source-free domain adaptation &amp; self-distillation.</span>
+        <span class="lang-zh">在港珠澳大桥部署基于 5G 与 <strong>NVIDIA Xavier NX</strong> 的边缘检测系统，结合无源域自适应与自蒸馏实现跨桥迁移。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">Data Anomaly Detection through Semisupervised Learning &amp; Class-Imbalanced CNNs (2 Papers)</div>
+      <div class="paper-authors"><strong>Yao Du*</strong>, Xiaoyou Wang*, Lingfang Li, Rongrong Hou, Xiaoqing Zhou, Yong Xia&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">SCHM 2023 (Co-first) / SSS 2022 (First Author)</span>
+        <a class="link-pill" href="https://onlinelibrary.wiley.com/doi/10.1155/2023/2430011">SCHM</a>
+        <a class="link-pill" href="https://www.techno-press.org/content/?page=article&journal=sss&volume=29&num=1&ordernum=7">SSS</a>
+      </div>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">Open-Source Curated List: Awesome Numerical Understanding Papers</div>
+      <div class="paper-meta">
+        <span class="venue-badge">GitHub Repository</span>
+        <a class="link-pill" href="https://github.com/duyao-art/Awesome-Numerical-Understanding-Papers">Repo</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Continuously maintained collection on numerical reasoning, mathematical grounding, and quantitative alignment in LLMs/MLLMs.</span>
+        <span class="lang-zh">持续维护的大语言模型 / 多模态大模型数值理解与定量推理前沿论文合集。</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Honors & Service -->
+  <section>
+    <h2>
+      <span class="lang-en">Honors &amp; Professional Service</span>
+      <span class="lang-zh">荣誉奖项与学术服务</span>
+    </h2>
+    <ul>
+      <li><strong>ICML 2026 Gold Reviewer Award</strong> &amp; <strong>CVPR 2025 Outstanding Reviewer</strong></li>
+      <li><strong>National Scholarship (Top 1%)</strong>, Ministry of Education, China (2016, 2017, 2018)</li>
+      <li>
+        <span class="lang-en">Reviewer: CVPR, ICCV, NeurIPS, ICML, MICCAI, BMVC, PRCV, IEEE TNNLS</span>
+        <span class="lang-zh">审稿人：CVPR、ICCV、NeurIPS、ICML、MICCAI、BMVC、PRCV、IEEE TNNLS</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Yao DU (杜尧) · Last updated Nov 2026</span>
+    <a href="https://mapmyvisitors.com/web/1bvj8" title="Visit tracker">Visitor Map</a>
+  </footer>
+</div>
+
+<script>
+  function toggleLang() {
+    const isEN = document.documentElement.lang === 'en';
+    document.documentElement.lang = isEN ? 'zh' : 'en';
+    document.querySelectorAll('.lang-en').forEach(el => {
+      el.style.display = isEN ? 'none' : (el.tagName === 'P' || el.tagName === 'DIV' ? 'block' : 'inline');
+    });
+    document.querySelectorAll('.lang-zh').forEach(el => {
+      el.style.display = isEN ? (el.tagName === 'P' || el.tagName === 'DIV' ? 'block' : 'inline') : 'none';
+    });
+    document.getElementById('lang-btn').textContent = isEN ? 'EN' : '中文';
+  }
+</script>
+</body>
+</html>
