@@ -143,35 +143,15 @@
       color: var(--primary);
     }
 
-    /* Competencies grid */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+    /* Focus bullets in hero */
+    .focus-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--muted);
     }
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 15px 16px;
-    }
-    .card h4 { margin: 0 0 6px; font-size: 15px; color: #0f172a; }
-    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
-
-    .skills-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 14px;
-    }
-    .skill-tag {
-      background: var(--primary-soft);
-      color: var(--primary);
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-size: 12.5px;
-      font-weight: 600;
-    }
+    .focus-list li { margin-bottom: 4px; }
+    .focus-list strong { color: var(--text); }
 
     /* News */
     .news-list { list-style: none; padding: 0; margin: 0; }
@@ -245,7 +225,7 @@
     @media (max-width: 760px) {
       .hero { flex-direction: column-reverse; text-align: center; }
       .hero-links { justify-content: center; }
-      .grid-3 { grid-template-columns: 1fr; }
+      .focus-list { text-align: left; }
       .avatar { width: 140px; height: 140px; }
     }
   </style>
@@ -267,18 +247,31 @@
       </div>
 
       <p class="lang-en">
-        I am a final-year Ph.D. candidate in Electronic and Computer Engineering at
+        I am a Ph.D. candidate in Electronic and Computer Engineering at
         <a href="https://hkust.edu.hk/">HKUST</a>, advised by <a href="https://xmengli.github.io/">Prof. Xiaomeng Li</a>.
-        My work bridges <strong>MLLM Post-Training (RL / GRPO)</strong>, <strong>Vision-Language &amp; Video Adaptation</strong>,
-        and <strong>AI for Healthcare &amp; Physical Systems</strong>. Previously, I received my M.Phil. from
+        Previously, I received my M.Phil. from
         <a href="https://www.polyu.edu.hk/">PolyU</a> (advised by <a href="https://www.polyu.edu.hk/cee/~ceyxia/">Prof. Yong Xia</a>)
         and B.Eng. (Rank 1/53) from <a href="https://en.nwpu.edu.cn/">Northwestern Polytechnical University</a>.
       </p>
       <p class="lang-zh">
         我是<a href="https://hkust.edu.hk/">香港科技大学</a>电子与计算机工程系博士研究生，导师为<a href="https://xmengli.github.io/">李小萌教授</a>。
-        研究与工程聚焦于 <strong>多模态大模型后训练（RL / GRPO）</strong>、<strong>视觉-语言与视频高效适配</strong>，以及 <strong>医疗影像与智能物联网系统</strong>。
         此前本科以专业第一（Rank 1/53）毕业于<a href="https://www.nwpu.edu.cn/">西北工业大学</a>，硕士毕业于<a href="https://www.polyu.edu.hk/">香港理工大学</a>（导师为夏勇讲座教授）。
       </p>
+
+      <ul class="focus-list">
+        <li>
+          <span class="lang-en"><strong>MLLM Post-Training &amp; Quantitative Perception:</strong> <a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a> (ICML '26), <a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a> (ECCV '24), <a href="https://github.com/xmed-lab/CLSS">CLSS</a> (NeurIPS '23).</span>
+          <span class="lang-zh"><strong>多模态大模型后训练与数值感知：</strong><a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a> (ICML '26)、<a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a> (ECCV '24)、<a href="https://github.com/xmed-lab/CLSS">CLSS</a> (NeurIPS '23)。</span>
+        </li>
+        <li>
+          <span class="lang-en"><strong>Video Adaptation &amp; Computational Pathology:</strong> <a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a> (MICCAI '25 Early Accept), <a href="https://arxiv.org/abs/2503.05933">PolarHE</a> (BIBM '25), <a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a> (TMI '26).</span>
+          <span class="lang-zh"><strong>视频基础模型适配与计算病理：</strong><a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a> (MICCAI '25 Early Accept)、<a href="https://arxiv.org/abs/2503.05933">PolarHE</a> (BIBM '25)、<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a> (TMI '26)。</span>
+        </li>
+        <li>
+          <span class="lang-en"><strong>Edge AIoT Deployment:</strong> 5G sensing &amp; source-free domain adaptation on NVIDIA Xavier NX for the Hong Kong–Zhuhai–Macao Bridge (<a href="https://ieeexplore.ieee.org/document/10197602">IEEE IoT-J '23</a>).</span>
+          <span class="lang-zh"><strong>边缘智能系统落地：</strong>港珠澳大桥 5G 无线传感与 NVIDIA Xavier NX 端侧异常检测部署（<a href="https://ieeexplore.ieee.org/document/10197602">IEEE IoT-J '23</a>）。</span>
+        </li>
+      </ul>
 
       <div class="hero-links">
         <a class="btn-primary" href="files/CV_DUYao_PhD_Update.pdf">Resume / CV (PDF)</a>
@@ -290,51 +283,6 @@
       </div>
     </div>
     <img class="avatar" src="images/duyao.jpg" alt="Yao DU">
-  </section>
-
-  <!-- Core Competencies -->
-  <section>
-    <h2>
-      <span class="lang-en">Core Competencies &amp; Engineering Stack</span>
-      <span class="lang-zh">核心技术能力与工程栈</span>
-    </h2>
-    <div class="grid-3">
-      <div class="card">
-        <h4>
-          <span class="lang-en">MLLM Post-Training &amp; RL</span>
-          <span class="lang-zh">大模型后训练与强化微调</span>
-        </h4>
-        <p class="lang-en">SFT &amp; GRPO reinforcement learning on Qwen2.5-VL (3B/7B); reward engineering for long-tailed &amp; quantitative reasoning without inference overhead.</p>
-        <p class="lang-zh">基于 Qwen2.5-VL (3B/7B) 的 SFT 与 GRPO 强化学习；面向长尾分布与数值推理的奖励函数设计，零推理额外开销。</p>
-      </div>
-      <div class="card">
-        <h4>
-          <span class="lang-en">Multimodal &amp; Video Adaptation</span>
-          <span class="lang-zh">多模态与视频高效适配</span>
-        </h4>
-        <p class="lang-en">CLIP/VLM adaptation, PEFT (CoOp/LoRA), attention-based temporal fusion, and latent diffusion cross-modal generation under few-shot / incomplete pairs.</p>
-        <p class="lang-zh">CLIP/VLM 跨模态对齐、参数高效微调（CoOp/LoRA）、视频时序注意力聚合及不完整配对下的扩散模型生成。</p>
-      </div>
-      <div class="card">
-        <h4>
-          <span class="lang-en">Data Pipelines &amp; Edge Deployment</span>
-          <span class="lang-zh">大规模数据管线与边缘部署</span>
-        </h4>
-        <p class="lang-en">Built 13K–129K multimodal training/evaluation pipelines; deployed 5G IoT anomaly detection with source-free domain adaptation on NVIDIA Xavier NX.</p>
-        <p class="lang-zh">主导构建 13K–129K 规模多模态数据与评测基准；完成港珠澳大桥 5G 边缘端（NVIDIA Xavier NX）实机部署。</p>
-      </div>
-    </div>
-
-    <div class="skills-row">
-      <span class="skill-tag">Python / PyTorch</span>
-      <span class="skill-tag">MLLM Post-Training (GRPO / SFT)</span>
-      <span class="skill-tag">Qwen2.5-VL / CLIP / Diffusion</span>
-      <span class="skill-tag">HuggingFace / PEFT</span>
-      <span class="skill-tag">Video Understanding</span>
-      <span class="skill-tag">Domain Adaptation</span>
-      <span class="skill-tag">NVIDIA Xavier NX / Edge AI</span>
-      <span class="skill-tag">Linux / Git / WandB</span>
-    </div>
   </section>
 
   <!-- News -->
