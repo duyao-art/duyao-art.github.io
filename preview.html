@@ -293,8 +293,8 @@
           <span class="lang-zh"><strong>多模态大模型后训练与数值推理：</strong>分布感知强化学习（<a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a>, ICML '26）、VLM 数值对齐（<a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a>, ECCV '24）、半监督对比回归（<a href="https://github.com/xmed-lab/CLSS">CLSS</a>, NeurIPS '23）。</span>
         </li>
         <li>
-          <span class="lang-en"><strong>Video &amp; Cross-Modal Foundation Adaptation:</strong> Few-shot video VLM adaptation (<a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a>, MICCAI '25 Early Accept), incomplete-pair latent diffusion (<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a>, TMI '26), feature-disentangled multimodal fusion (<a href="https://arxiv.org/abs/2503.05933">PolarHE</a>, BIBM '25).</span>
-          <span class="lang-zh"><strong>视频与跨模态基础模型适配：</strong>少样本视频 VLM 适配（<a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a>, MICCAI '25 Early Accept）、不完整配对扩散生成（<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a>, TMI '26）、跨模态特征解耦融合（<a href="https://arxiv.org/abs/2503.05933">PolarHE</a>, BIBM '25）。</span>
+          <span class="lang-en"><strong>Video &amp; Cross-Modal Foundation Adaptation:</strong> Few-shot video VLM adaptation (<a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a>, MICCAI '25), incomplete-pair latent diffusion (<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a>, TMI '26), feature-disentangled multimodal fusion (<a href="https://arxiv.org/abs/2503.05933">PolarHE</a>, BIBM '25).</span>
+          <span class="lang-zh"><strong>视频与跨模态基础模型适配：</strong>少样本视频 VLM 适配（<a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a>, MICCAI '25）、不完整配对扩散生成（<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a>, TMI '26）、跨模态特征解耦融合（<a href="https://arxiv.org/abs/2503.05933">PolarHE</a>, BIBM '25）。</span>
         </li>
       </ul>
 
@@ -321,7 +321,7 @@
       <li><span class="news-date">[2026-06]</span><span><span class="lang-en"><em>CardiacPULSE</em> accepted to <strong>MICCAI 2026</strong>.</span><span class="lang-zh">合作论文 <em>CardiacPULSE</em> 被 <strong>MICCAI 2026</strong> 录用。</span></span></li>
       <li><span class="news-date">[2026-05]</span><span><span class="lang-en">First-author paper <em>CCC-GRPO</em> accepted to <strong>ICML 2026</strong>; recognized as <strong>ICML 2026 Gold Reviewer</strong>.</span><span class="lang-zh">一作论文 <em>CCC-GRPO</em> 被 <strong>ICML 2026</strong> 录用，并获评 <strong>ICML 2026 金牌审稿人</strong>。</span></span></li>
       <li><span class="news-date">[2025-10]</span><span><span class="lang-en">First-author paper <em>PolarHE</em> accepted to <strong>IEEE BIBM 2025</strong>.</span><span class="lang-zh">一作论文 <em>PolarHE</em> 被 <strong>IEEE BIBM 2025</strong> 录用。</span></span></li>
-      <li><span class="news-date">[2025-06]</span><span><span class="lang-en">Two papers accepted to <strong>MICCAI 2025</strong> (<em>CardiacCLIP</em> as <strong>Early Accept</strong>).</span><span class="lang-zh">两篇论文被 <strong>MICCAI 2025</strong> 录用（一作 <em>CardiacCLIP</em> 获 <strong>Early Accept</strong>）。</span></span></li>
+      <li><span class="news-date">[2025-06]</span><span><span class="lang-en">Two papers accepted to <strong>MICCAI 2025</strong>.</span><span class="lang-zh">两篇论文被 <strong>MICCAI 2025</strong> 录用。</span></span></li>
       <li><span class="news-date">[2025-03]</span><span><span class="lang-en">Recognized as <strong>CVPR 2025 Outstanding Reviewer</strong>.</span><span class="lang-zh">获评 <strong>CVPR 2025 优秀审稿人</strong>。</span></span></li>
     </ul>
   </section>
@@ -347,8 +347,8 @@
         <a class="link-pill" href="https://github.com/xmed-lab/CCC-GRPO">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Proposed plug-and-play batch-level CCC reward for GRPO on Qwen2.5-VL-3B/7B + curated a 129K multimodal DIR benchmark; reduced BoneAge-DIR MAE by <strong>+23.55%</strong> over SFT with zero architectural changes.</span>
-        <span class="lang-zh">基于 Qwen2.5-VL-3B/7B 提出即插即用的 batch 级 CCC 分布感知奖励（GRPO）并构建 129K 多模态长尾基准；不改动模型结构，在 BoneAge-DIR 上相对 SFT 降低 MAE <strong>23.55%</strong>。</span>
+        <span class="lang-en">Batch-level distributional RL supervision (GRPO) eliminates regression-to-the-mean collapse in MLLMs under long-tailed targets without architectural changes.</span>
+        <span class="lang-zh">以 batch 级分布感知强化学习替代逐点监督，在不修改模型结构的前提下消除多模态大模型在长尾回归中的均值坍缩。</span>
       </p>
     </div>
 
@@ -361,8 +361,8 @@
         <a class="link-pill" href="https://github.com/xmed-lab/NumCLIP">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Coarse-to-fine linguistic concept mapping + cross-modal ranking contrastive regularization on CLIP ViT-B/16; boosted historical dating accuracy by <strong>+10.0%</strong> and aesthetics accuracy by <strong>+3.83%</strong>.</span>
-        <span class="lang-zh">在 CLIP ViT-B/16 上提出粗到细语言概念映射与跨模态排序对比正则化；在历史图像断代与美学评分任务上分别提升准确率 <strong>+10.0%</strong> 与 <strong>+3.83%</strong>。</span>
+        <span class="lang-en">Teaches VLMs a number sense by bridging continuous values to common linguistic concepts with ranking-regularized cross-modal alignment.</span>
+        <span class="lang-zh">将连续数值映射到自然语言概念并辅以跨模态排序正则化，使视觉-语言模型具备定量与序数感知能力。</span>
       </p>
     </div>
 
@@ -375,8 +375,8 @@
         <a class="link-pill" href="https://github.com/xmed-lab/CLSS">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">First framework to recover ordinal supervision from unlabeled feature similarity via spectral seriation for semi-supervised contrastive regression.</span>
-        <span class="lang-zh">首个通过谱排序从无标注特征相似度中恢复序数监督信号的半监督对比回归框架，并附理论收敛保证。</span>
+        <span class="lang-en">Unlocks unlabeled data for contrastive regression by recovering ordinal rankings directly from feature similarity via spectral seriation.</span>
+        <span class="lang-zh">利用谱排序从无标注特征相似度中恢复序数监督信号，首次实现无标注数据的对比回归预训练。</span>
       </p>
     </div>
 
@@ -387,8 +387,8 @@
         <a class="link-pill" href="https://github.com/duyao-art/Awesome-Numerical-Understanding-Papers">Repo</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Continuously maintained collection on numerical reasoning, mathematical grounding, and quantitative alignment in LLMs/MLLMs.</span>
-        <span class="lang-zh">持续维护的大语言模型 / 多模态大模型数值理解与定量推理前沿论文合集。</span>
+        <span class="lang-en">A curated reading list on numerical reasoning, quantitative perception, and mathematical grounding in LLMs and MLLMs.</span>
+        <span class="lang-zh">持续维护的大语言模型与多模态大模型数值推理及定量感知前沿论文合集。</span>
       </p>
     </div>
 
@@ -401,13 +401,13 @@
       <div class="paper-title">CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner</div>
       <div class="paper-authors"><strong>Yao Du</strong>, Jiarong Guo, Xiaomeng Li&dagger;</div>
       <div class="paper-meta">
-        <span class="venue-badge highlight">MICCAI 2025 · Early Accept (First Author)</span>
+        <span class="venue-badge highlight">MICCAI 2025 (First Author)</span>
         <a class="link-pill" href="https://papers.miccai.org/miccai-2025/paper/0034_paper.pdf">Paper</a>
         <a class="link-pill" href="https://github.com/xmed-lab/CardiacCLIP">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Unified video VLM fine-tuning codebase with attention-based frame aggregation (MFL) and multi-scale visual grounding (EchoZoom); cut 1-shot MAE by <strong>2.07</strong> across 10K+ videos.</span>
-        <span class="lang-zh">搭建统一视频 VLM 微调代码库，结合时序注意力聚合与多尺度缩放，在万级视频基准的 1-shot 设置下 MAE 降低 <strong>2.07</strong>。</span>
+        <span class="lang-en">Adapts image-pretrained VLMs to echocardiogram videos via attention-based frame aggregation and multi-scale zooming under few-shot supervision.</span>
+        <span class="lang-zh">通过多帧注意力聚合与多尺度缩放将图像级 VLM 高效适配到动态视频，在少样本下捕捉精细时空表征。</span>
       </p>
     </div>
 
@@ -419,8 +419,8 @@
         <a class="link-pill" href="https://doi.org/10.1109/TMI.2026.3709810">DOI</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Latent diffusion with cross-modality cross-attention and contrastive pseudo-supervision for multi-target generation under incomplete pairing.</span>
-        <span class="lang-zh">基于隐空间扩散与跨模态交叉注意力，解决不完全配对条件下的多目标跨模态生成与一致性保持问题。</span>
+        <span class="lang-en">Collaborative latent diffusion with cross-modality attention and pseudo-supervision for multi-target generation from incompletely paired data.</span>
+        <span class="lang-zh">利用跨模态交叉注意力驱动隐空间扩散与伪监督，解决不完全配对条件下的多目标跨模态生成问题。</span>
       </p>
     </div>
 
@@ -433,8 +433,8 @@
         <a class="link-pill" href="https://arxiv.org/abs/2503.05933">arXiv</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Curated <strong>13,000+ paired multimodal images</strong> and proposed feature-disentangled fusion so auxiliary modality supervision improves single-modality inference (86.70% / 89.06% acc).</span>
-        <span class="lang-zh">构建 <strong>13,000+</strong> 配对多模态数据集，提出特征解耦融合框架，实现训练期跨模态增强、推理期仅需单模态输入。</span>
+        <span class="lang-en">Disentangles shared and modality-specific representations across paired multimodal images so auxiliary supervision improves single-modality inference.</span>
+        <span class="lang-zh">在配对多模态数据上解耦共享与特有表征，使训练期辅助模态监督能够直接增强推理期的单模态表现。</span>
       </p>
     </div>
 
@@ -447,8 +447,8 @@
         <a class="link-pill" href="https://github.com/xmed-lab/CardiacPulse">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Ultralight <strong>103K-parameter</strong> self-supervised video keyframe detector using Fourier temporal priors; cuts timing MAE by 31% without labels.</span>
-        <span class="lang-zh">仅 <strong>103K 参数</strong>的频域自监督时序关键帧检测网络，无需标注将定位误差降低 31%。</span>
+        <span class="lang-en">Ultralight self-supervised temporal keyframe detection guided by Fourier periodicity priors without labels.</span>
+        <span class="lang-zh">基于频域周期先验的极轻量自监督时序关键帧检测框架，完全无需人工标注。</span>
       </p>
     </div>
 
@@ -475,8 +475,8 @@
           <a class="link-pill" href="https://ieeexplore.ieee.org/document/10197602">Paper</a>
         </div>
         <p class="paper-impact">
-          <span class="lang-en">Deployed real-time AI anomaly detection on <strong>NVIDIA Xavier NX</strong> over 5G for the Hong Kong–Zhuhai–Macao Bridge using source-free domain adaptation &amp; self-distillation.</span>
-          <span class="lang-zh">在港珠澳大桥部署基于 5G 与 <strong>NVIDIA Xavier NX</strong> 的边缘检测系统，结合无源域自适应与自蒸馏实现跨桥迁移。</span>
+          <span class="lang-en">5G wireless edge monitoring system with source-free domain adaptation deployed on NVIDIA Xavier NX for the Hong Kong–Zhuhai–Macao Bridge.</span>
+          <span class="lang-zh">在港珠澳大桥落地的 5G 边缘传感监测系统，基于无源域自适应与自蒸馏部署于 NVIDIA Xavier NX。</span>
         </p>
       </div>
 
