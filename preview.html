@@ -210,6 +210,34 @@
       color: #334155;
     }
 
+    /* Collapsible earlier work */
+    details.earlier-work {
+      margin-top: 22px;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      background: var(--card-bg);
+    }
+    details.earlier-work summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--muted);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.earlier-work summary::-webkit-details-marker { display: none; }
+    details.earlier-work summary::after {
+      content: "Expand +";
+      font-size: 12.5px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    details.earlier-work[open] summary::after { content: "Collapse −"; }
+    details.earlier-work[open] summary { margin-bottom: 12px; color: var(--text); }
+
     .lang-zh { display: none; }
     footer {
       margin-top: 44px;
@@ -242,34 +270,31 @@
     <div class="hero-text">
       <h1>Yao DU &nbsp;·&nbsp; 杜尧</h1>
       <div class="status-pill">
-        <span class="lang-en">Ph.D. Candidate @ HKUST (Expected Summer 2027) · Seeking 2027 Full-Time Roles &amp; Research Internships</span>
-        <span class="lang-zh">香港科技大学 ECE 博士生（预计 2027 年中毕业）· 求职意向：2027 届大模型/多模态算法全职 &amp; 科研实习</span>
+        <span class="lang-en">Ph.D. Candidate @ HKUST (Expected Summer 2027) · Seeking General AI / MLLM Roles &amp; Research Internships</span>
+        <span class="lang-zh">香港科技大学 ECE 博士生（预计 2027 年中毕业）· 求职意向：2027 届通用大模型 / 多模态算法全职 &amp; 科研实习</span>
       </div>
 
       <p class="lang-en">
         I am a Ph.D. candidate in Electronic and Computer Engineering at
         <a href="https://hkust.edu.hk/">HKUST</a>, advised by <a href="https://xmengli.github.io/">Prof. Xiaomeng Li</a>.
-        Previously, I received my M.Phil. from
-        <a href="https://www.polyu.edu.hk/">PolyU</a> (advised by <a href="https://www.polyu.edu.hk/cee/~ceyxia/">Prof. Yong Xia</a>)
-        and B.Eng. (Rank 1/53) from <a href="https://en.nwpu.edu.cn/">Northwestern Polytechnical University</a>.
+        My research centers on <strong>Multimodal LLMs (Post-Training &amp; RL)</strong>, <strong>Vision-Language &amp; Video Adaptation</strong>,
+        and <strong>Quantitative Visual Perception</strong>. Previously, I received my M.Phil. from
+        <a href="https://www.polyu.edu.hk/">PolyU</a> and B.Eng. (Rank 1/53) from <a href="https://en.nwpu.edu.cn/">Northwestern Polytechnical University</a>.
       </p>
       <p class="lang-zh">
-        我是<a href="https://hkust.edu.hk/">香港科技大学</a>电子与计算机工程系博士研究生，导师为<a href="https://xmengli.github.io/">李小萌教授</a>。
-        此前本科以专业第一（Rank 1/53）毕业于<a href="https://www.nwpu.edu.cn/">西北工业大学</a>，硕士毕业于<a href="https://www.polyu.edu.hk/">香港理工大学</a>（导师为夏勇讲座教授）。
+        我是<a href="https://hkust.edu.hk/">香港科技大学</a>电子与计算机工程系博士研究生，导师为<a href="https://xmengli.github.io/">李小萌教授</a>，
+        研究聚焦 <strong>多模态大模型后训练（RL / GRPO）</strong>、<strong>视觉-语言与视频高效适配</strong> 以及 <strong>定量视觉感知</strong>。
+        此前本科以专业第一（Rank 1/53）毕业于<a href="https://www.nwpu.edu.cn/">西北工业大学</a>，硕士毕业于<a href="https://www.polyu.edu.hk/">香港理工大学</a>。
       </p>
 
       <ul class="focus-list">
         <li>
-          <span class="lang-en"><strong>MLLM Post-Training &amp; Quantitative Perception:</strong> <a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a> (ICML '26), <a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a> (ECCV '24), <a href="https://github.com/xmed-lab/CLSS">CLSS</a> (NeurIPS '23).</span>
-          <span class="lang-zh"><strong>多模态大模型后训练与数值感知：</strong><a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a> (ICML '26)、<a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a> (ECCV '24)、<a href="https://github.com/xmed-lab/CLSS">CLSS</a> (NeurIPS '23)。</span>
+          <span class="lang-en"><strong>MLLM Post-Training &amp; Quantitative Reasoning:</strong> Distribution-aware RL (<a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a>, ICML '26), VLM number grounding (<a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a>, ECCV '24), semi-supervised deep regression (<a href="https://github.com/xmed-lab/CLSS">CLSS</a>, NeurIPS '23).</span>
+          <span class="lang-zh"><strong>多模态大模型后训练与数值推理：</strong>分布感知强化学习（<a href="https://github.com/xmed-lab/CCC-GRPO">CCC-GRPO</a>, ICML '26）、VLM 数值对齐（<a href="https://github.com/xmed-lab/NumCLIP">NumCLIP</a>, ECCV '24）、半监督对比回归（<a href="https://github.com/xmed-lab/CLSS">CLSS</a>, NeurIPS '23）。</span>
         </li>
         <li>
-          <span class="lang-en"><strong>Video Adaptation &amp; Computational Pathology:</strong> <a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a> (MICCAI '25 Early Accept), <a href="https://arxiv.org/abs/2503.05933">PolarHE</a> (BIBM '25), <a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a> (TMI '26).</span>
-          <span class="lang-zh"><strong>视频基础模型适配与计算病理：</strong><a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a> (MICCAI '25 Early Accept)、<a href="https://arxiv.org/abs/2503.05933">PolarHE</a> (BIBM '25)、<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a> (TMI '26)。</span>
-        </li>
-        <li>
-          <span class="lang-en"><strong>Edge AIoT Deployment:</strong> 5G sensing &amp; source-free domain adaptation on NVIDIA Xavier NX for the Hong Kong–Zhuhai–Macao Bridge (<a href="https://ieeexplore.ieee.org/document/10197602">IEEE IoT-J '23</a>).</span>
-          <span class="lang-zh"><strong>边缘智能系统落地：</strong>港珠澳大桥 5G 无线传感与 NVIDIA Xavier NX 端侧异常检测部署（<a href="https://ieeexplore.ieee.org/document/10197602">IEEE IoT-J '23</a>）。</span>
+          <span class="lang-en"><strong>Video &amp; Cross-Modal Foundation Adaptation:</strong> Few-shot video VLM adaptation (<a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a>, MICCAI '25 Early Accept), incomplete-pair latent diffusion (<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a>, TMI '26), feature-disentangled multimodal fusion (<a href="https://arxiv.org/abs/2503.05933">PolarHE</a>, BIBM '25).</span>
+          <span class="lang-zh"><strong>视频与跨模态基础模型适配：</strong>少样本视频 VLM 适配（<a href="https://github.com/xmed-lab/CardiacCLIP">CardiacCLIP</a>, MICCAI '25 Early Accept）、不完整配对扩散生成（<a href="https://doi.org/10.1109/TMI.2026.3709810">MUST</a>, TMI '26）、跨模态特征解耦融合（<a href="https://arxiv.org/abs/2503.05933">PolarHE</a>, BIBM '25）。</span>
         </li>
       </ul>
 
@@ -309,8 +334,8 @@
     </h2>
 
     <h3 class="group-title">
-      <span class="lang-en">1. MLLM Post-Training, RL &amp; Quantitative Visual Perception</span>
-      <span class="lang-zh">1. 多模态大模型后训练、强化学习与数值感知</span>
+      <span class="lang-en">1. MLLM Post-Training, RL &amp; Quantitative Reasoning</span>
+      <span class="lang-zh">1. 多模态大模型后训练、强化学习与数值推理</span>
     </h3>
 
     <div class="paper-item">
@@ -355,9 +380,21 @@
       </p>
     </div>
 
+    <div class="paper-item">
+      <div class="paper-title">Open-Source Project: Awesome Numerical Understanding Papers</div>
+      <div class="paper-meta">
+        <span class="venue-badge">GitHub Curated List</span>
+        <a class="link-pill" href="https://github.com/duyao-art/Awesome-Numerical-Understanding-Papers">Repo</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Continuously maintained collection on numerical reasoning, mathematical grounding, and quantitative alignment in LLMs/MLLMs.</span>
+        <span class="lang-zh">持续维护的大语言模型 / 多模态大模型数值理解与定量推理前沿论文合集。</span>
+      </p>
+    </div>
+
     <h3 class="group-title">
-      <span class="lang-en">2. Video Foundation Model Adaptation &amp; Computational Pathology</span>
-      <span class="lang-zh">2. 视频基础模型适配与多模态医学影像</span>
+      <span class="lang-en">2. Multimodal, Video &amp; Diffusion Model Adaptation</span>
+      <span class="lang-zh">2. 多模态、视频基础模型适配与跨模态生成</span>
     </h3>
 
     <div class="paper-item">
@@ -369,8 +406,21 @@
         <a class="link-pill" href="https://github.com/xmed-lab/CardiacCLIP">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Built a unified fine-tuning codebase for echocardiogram foundation models (EchoCLIP, EchoPrime, PanEcho); reduced 1-shot LVEF MAE by <strong>2.07</strong> on EchoNet-Dynamic (10K+ videos).</span>
-        <span class="lang-zh">搭建兼容 EchoCLIP/EchoPrime/PanEcho 的统一视频微调代码库，结合时序注意力聚合与多尺度缩放，在 EchoNet-Dynamic 1-shot 设置下 MAE 降低 <strong>2.07</strong>。</span>
+        <span class="lang-en">Unified video VLM fine-tuning codebase with attention-based frame aggregation (MFL) and multi-scale visual grounding (EchoZoom); cut 1-shot MAE by <strong>2.07</strong> across 10K+ videos.</span>
+        <span class="lang-zh">搭建统一视频 VLM 微调代码库，结合时序注意力聚合与多尺度缩放，在万级视频基准的 1-shot 设置下 MAE 降低 <strong>2.07</strong>。</span>
+      </p>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-title">MUST: Multi-Style Virtual Staining with Incomplete Pairs</div>
+      <div class="paper-authors">Jiaxin Zhuang, <strong>Yao Du</strong>, Xiaoyu Zheng, Linshan Wu, Chao He, Lin Luo, Hao Chen&dagger;</div>
+      <div class="paper-meta">
+        <span class="venue-badge">IEEE TMI 2026 (Second Author)</span>
+        <a class="link-pill" href="https://doi.org/10.1109/TMI.2026.3709810">DOI</a>
+      </div>
+      <p class="paper-impact">
+        <span class="lang-en">Latent diffusion with cross-modality cross-attention and contrastive pseudo-supervision for multi-target generation under incomplete pairing.</span>
+        <span class="lang-zh">基于隐空间扩散与跨模态交叉注意力，解决不完全配对条件下的多目标跨模态生成与一致性保持问题。</span>
       </p>
     </div>
 
@@ -383,21 +433,8 @@
         <a class="link-pill" href="https://arxiv.org/abs/2503.05933">arXiv</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Curated a <strong>13,000+ paired Polar-H&amp;E</strong> dataset with custom optical acquisition pipeline; feature disentanglement improves H&amp;E-only test-time classification (86.70% Chaoyang / 89.06% MHIST).</span>
-        <span class="lang-zh">协同搭建偏振成像采集管线并构建 <strong>13,000+</strong> 配对 Polar-H&amp;E 数据集，通过特征解耦实现训练期跨模态增强、推理期仅需常规 H&amp;E。</span>
-      </p>
-    </div>
-
-    <div class="paper-item">
-      <div class="paper-title">MUST: Multi-Style Virtual Staining with Incomplete Pairs</div>
-      <div class="paper-authors">Jiaxin Zhuang, <strong>Yao Du</strong>, Xiaoyu Zheng, Linshan Wu, Chao He, Lin Luo, Hao Chen&dagger;</div>
-      <div class="paper-meta">
-        <span class="venue-badge">IEEE TMI 2026 (Second Author)</span>
-        <a class="link-pill" href="https://doi.org/10.1109/TMI.2026.3709810">DOI</a>
-      </div>
-      <p class="paper-impact">
-        <span class="lang-en">Latent diffusion with cross-modality cross-attention and contrastive semantic preservation for multi-style histology virtual staining under incomplete pairing.</span>
-        <span class="lang-zh">基于隐空间扩散与跨模态交叉注意力，解决不完全配对条件下多染色模态虚拟生成问题。</span>
+        <span class="lang-en">Curated <strong>13,000+ paired multimodal images</strong> and proposed feature-disentangled fusion so auxiliary modality supervision improves single-modality inference (86.70% / 89.06% acc).</span>
+        <span class="lang-zh">构建 <strong>13,000+</strong> 配对多模态数据集，提出特征解耦融合框架，实现训练期跨模态增强、推理期仅需单模态输入。</span>
       </p>
     </div>
 
@@ -410,8 +447,8 @@
         <a class="link-pill" href="https://github.com/xmed-lab/CardiacPulse">Code</a>
       </div>
       <p class="paper-impact">
-        <span class="lang-en">Ultralight <strong>103K-parameter</strong> edge-friendly network using Fourier temporal priors; achieves 34.0 ms MAE (-31%) without ECG or phase labels.</span>
-        <span class="lang-zh">仅 <strong>103K 参数</strong>的轻量频域自监督网络，无需 ECG 或标注即可定位超声关键帧，误差降低 31%。</span>
+        <span class="lang-en">Ultralight <strong>103K-parameter</strong> self-supervised video keyframe detector using Fourier temporal priors; cuts timing MAE by 31% without labels.</span>
+        <span class="lang-zh">仅 <strong>103K 参数</strong>的频域自监督时序关键帧检测网络，无需标注将定位误差降低 31%。</span>
       </p>
     </div>
 
@@ -424,45 +461,36 @@
       </div>
     </div>
 
-    <h3 class="group-title">
-      <span class="lang-en">3. Edge AIoT &amp; Industrial Infrastructure Systems</span>
-      <span class="lang-zh">3. 边缘智能物联网与工程系统落地</span>
-    </h3>
+    <details class="earlier-work">
+      <summary>
+        <span class="lang-en">Earlier Work (M.Phil. @ PolyU, 2019–2022): Edge Computing &amp; Sensing Anomaly Detection (5 papers · 174 citations)</span>
+        <span class="lang-zh">早期工作（港理工硕士期间，2019–2022）：边缘计算与传感异常检测（共 5 篇，已折叠）</span>
+      </summary>
 
-    <div class="paper-item">
-      <div class="paper-title">Wireless IoT Monitoring System in Hong Kong–Zhuhai–Macao Bridge and Edge Computing for Anomaly Detection</div>
-      <div class="paper-authors">Xiaoyou Wang, Wanglin Wu, <strong>Yao Du</strong>, Jiannong Cao, Qianyi Chen, Yong Xia&dagger;</div>
-      <div class="paper-meta">
-        <span class="venue-badge">IEEE IoT Journal 2023 (66 Citations)</span>
-        <a class="link-pill" href="https://ieeexplore.ieee.org/document/10197602">Paper</a>
+      <div class="paper-item">
+        <div class="paper-title">Wireless IoT Monitoring System in Hong Kong–Zhuhai–Macao Bridge and Edge Computing for Anomaly Detection</div>
+        <div class="paper-authors">Xiaoyou Wang, Wanglin Wu, <strong>Yao Du</strong>, Jiannong Cao, Qianyi Chen, Yong Xia&dagger;</div>
+        <div class="paper-meta">
+          <span class="venue-badge">IEEE IoT Journal 2023 (66 Citations)</span>
+          <a class="link-pill" href="https://ieeexplore.ieee.org/document/10197602">Paper</a>
+        </div>
+        <p class="paper-impact">
+          <span class="lang-en">Deployed real-time AI anomaly detection on <strong>NVIDIA Xavier NX</strong> over 5G for the Hong Kong–Zhuhai–Macao Bridge using source-free domain adaptation &amp; self-distillation.</span>
+          <span class="lang-zh">在港珠澳大桥部署基于 5G 与 <strong>NVIDIA Xavier NX</strong> 的边缘检测系统，结合无源域自适应与自蒸馏实现跨桥迁移。</span>
+        </p>
       </div>
-      <p class="paper-impact">
-        <span class="lang-en">Deployed AI anomaly detection on <strong>NVIDIA Xavier NX</strong> over 5G for the Hong Kong–Zhuhai–Macao Bridge using source-free domain adaptation &amp; self-distillation.</span>
-        <span class="lang-zh">在港珠澳大桥部署基于 5G 与 <strong>NVIDIA Xavier NX</strong> 的边缘检测系统，结合无源域自适应与自蒸馏实现跨桥迁移。</span>
-      </p>
-    </div>
 
-    <div class="paper-item">
-      <div class="paper-title">Data Anomaly Detection through Semisupervised Learning &amp; Class-Imbalanced CNNs (2 Papers)</div>
-      <div class="paper-authors"><strong>Yao Du*</strong>, Xiaoyou Wang*, Lingfang Li, Rongrong Hou, Xiaoqing Zhou, Yong Xia&dagger;</div>
-      <div class="paper-meta">
-        <span class="venue-badge">SCHM 2023 (Co-first) / SSS 2022 (First Author)</span>
-        <a class="link-pill" href="https://onlinelibrary.wiley.com/doi/10.1155/2023/2430011">SCHM</a>
-        <a class="link-pill" href="https://www.techno-press.org/content/?page=article&journal=sss&volume=29&num=1&ordernum=7">SSS</a>
+      <div class="paper-item">
+        <div class="paper-title">Semi-Supervised &amp; Class-Imbalanced Sensor Anomaly Detection (4 Journal Papers)</div>
+        <div class="paper-authors"><strong>Yao Du*</strong>, Xiaoyou Wang*, Lingfang Li, Yuxuan Zhang, Yong Xia&dagger;</div>
+        <div class="paper-meta">
+          <span class="venue-badge">SCHM 2023 (Co-first) / SSS 2022 (1st) / SCHM 2022 / SSS 2022</span>
+          <a class="link-pill" href="https://onlinelibrary.wiley.com/doi/10.1155/2023/2430011">SCHM '23</a>
+          <a class="link-pill" href="https://www.techno-press.org/content/?page=article&journal=sss&volume=29&num=1&ordernum=7">SSS '22</a>
+          <a class="link-pill" href="https://scholar.google.com/citations?user=8krbrWsAAAAJ">Full List</a>
+        </div>
       </div>
-    </div>
-
-    <div class="paper-item">
-      <div class="paper-title">Open-Source Curated List: Awesome Numerical Understanding Papers</div>
-      <div class="paper-meta">
-        <span class="venue-badge">GitHub Repository</span>
-        <a class="link-pill" href="https://github.com/duyao-art/Awesome-Numerical-Understanding-Papers">Repo</a>
-      </div>
-      <p class="paper-impact">
-        <span class="lang-en">Continuously maintained collection on numerical reasoning, mathematical grounding, and quantitative alignment in LLMs/MLLMs.</span>
-        <span class="lang-zh">持续维护的大语言模型 / 多模态大模型数值理解与定量推理前沿论文合集。</span>
-      </p>
-    </div>
+    </details>
   </section>
 
   <!-- Honors & Service -->
